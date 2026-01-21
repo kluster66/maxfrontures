@@ -1,0 +1,12 @@
+# AWS Configuration
+aws:
+  profile: default
+  region: us-west-2
+
+# S3 Configuration
+s3:
+  bucket_name: invoice-input-981622174323-us-west-2
+
+# DynamoDB Configuration
+dynamodb:
+  table_name: invoices-extractor

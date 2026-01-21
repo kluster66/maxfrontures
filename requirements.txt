@@ -1,0 +1,7 @@
+streamlit
+boto3
+pyyaml
+pandas
+openpyxl
+pytest
+moto
